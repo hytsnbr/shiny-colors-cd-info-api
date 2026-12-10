@@ -1,5 +1,5 @@
 # Denoのバージョンを明示的に固定
-ARG DENO_VERSION=2.9.8
+ARG DENO_VERSION=2.9.9
 FROM denoland/deno:${DENO_VERSION}
 
 ARG USERNAME=vscode
